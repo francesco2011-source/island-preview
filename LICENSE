@@ -1,0 +1,82 @@
+Island License
+Version 1.0, 29 December 2026
+
+Copyright (c) 2026 francesco2011-source (https://github.com/francesco2011-source)
+All rights reserved, except as stated below.
+
+1. What this license covers
+
+"Island" means the Island app for macOS, its source code, its documentation
+and its design, in every version that comes with this license, except the
+third-party parts described in section 5. "The author" is the copyright
+holder named above.
+
+Island is licensed, not sold. It is not open source, even where its source
+code can be read.
+
+2. What you may do
+
+If you received Island from the author, you may install it and use it for
+free on Macs that you own or control, for personal, non-commercial purposes.
+You may keep a backup copy for yourself.
+
+3. What you may not do without written permission from the author
+
+- Share, publish, upload, rent, lend, sell or give away Island or any copy.
+- Use Island, or any part of it, in another product or service.
+- Change Island, or make and distribute versions based on it.
+- Use Island in a business or to earn money.
+- Remove or change this license, the copyright notice or the credits.
+- Remove or get around any protection or license check in Island.
+- Present Island as your own, or use its name or icon for something else.
+- Decompile, disassemble or reverse engineer Island.
+
+The last point does not apply where the law allows it regardless of an
+agreement, or where the license of a third-party part requires it to be
+allowed. This includes changing the Open CASCADE Technology library for your
+own use and debugging those changes.
+
+4. Permission for other uses
+
+The author can allow any other use in writing. A permission is valid only for
+the person and the use it names.
+
+5. Third-party parts
+
+Island includes or works with software, a face recognition model, sounds and
+other material made by other people. The author does not claim ownership of
+them. Each part stays under its own terms, which come first over this license
+for that part. Nothing here limits the rights those terms give you.
+
+The parts and their terms are listed in ACKNOWLEDGEMENTS.md in the source
+code, and in Contents/Resources/Licenze inside the app. Among them, FFmpeg is
+a separate program under the GNU GPL version 3, and the face recognition model
+is available for non-commercial research purposes only.
+
+6. Your content
+
+What you create with Island, such as notes, screenshots and recordings, is
+yours. You are responsible for having the right to download, record or
+convert the material you use.
+
+7. No warranty
+
+Island is provided "as is", without warranty of any kind, to the extent the
+law allows. Back up anything important before using it.
+
+8. Liability
+
+To the extent the law allows, the author is not liable for damage or loss of
+data caused by using Island or by not being able to use it. Nothing in this
+license excludes liability that cannot be excluded by law, or takes away
+rights that the law gives to consumers.
+
+9. End of the license
+
+This license ends if you break its terms. You must then stop using Island and
+delete your copies. Sections 3, 5, 7 and 8 continue to apply.
+
+10. Law
+
+This license is governed by Italian law, without affecting the mandatory
+protection of the country where you live.

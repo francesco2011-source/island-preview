@@ -1,0 +1,2 @@
+Face recognition model: ArcFace w600k_mbf, from InsightFace (https://github.com/deepinsight/insightface).
+The InsightFace code is MIT. The trained model is available for non-commercial research purposes only.
