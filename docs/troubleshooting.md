@@ -4,6 +4,8 @@
 
 ## Opening Island
 
+**The DMG asks for a password.** This is a preview, and the download is encrypted. The author gives the password to the people invited to try it. Type it exactly as you received it, hyphens included.
+
 **macOS says it can't open Island.** Island isn't notarized by Apple. Close the message, open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
 
 **I opened Island and nothing appeared.** Look at the notch: there is no window, Dock icon or menu bar icon. Right-click the notch for the settings. If the notch is turned off, opening Island again from Applications shows the settings.

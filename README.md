@@ -3,9 +3,9 @@
 <p align="center"><b>Your Mac's notch, put to work.</b><br>Music, files, tools and live activities in native Liquid Glass.</p>
 <p align="center">
   <a href="https://github.com/francesco2011-source/island-preview/releases/download/v0.36.7/Island.dmg"><b>⬇️ Download Island 0.36.7</b></a><br>
-  macOS 26 or later · Apple silicon · 123 MB · 6 languages<br>
+  macOS 26 or later · Apple silicon · 167 MB · 6 languages<br>
   <a href="LICENSE"><b>Island License</b></a> · Personal, non-commercial use only<br>
-  <b>Private preview: please don't share the app or this page</b>
+  <b>Preview: the download opens only with a password from the author</b>
 </p>
 <p align="center">
   <a href="docs/tour.md"><b>Try it in ten minutes</b></a> ·
@@ -50,7 +50,7 @@ And also:
 
 ## Install
 
-1. [Download `Island.dmg`](https://github.com/francesco2011-source/island-preview/releases/latest), open it and drag **Island** to **Applications**.
+1. [Download `Island.dmg`](https://github.com/francesco2011-source/island-preview/releases/latest), open it, type the password you received from the author and drag **Island** to **Applications**.
 2. Open Island. macOS blocks it because it isn't notarized by Apple. Close the message, go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. This is needed only once.
 3. The notch lights up with a welcome and a short interactive tour.
 

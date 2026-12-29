@@ -4,7 +4,7 @@
 
 ## Install
 
-1. Open `Island.dmg` and drag **Island** to **Applications**.
+1. Open `Island.dmg`, type the password you received from the author and drag **Island** to **Applications**.
 2. Open Island from Applications. macOS says it can't check the app, because it isn't notarized by Apple.
 3. Close the message, open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. macOS asks you to confirm once.
 
