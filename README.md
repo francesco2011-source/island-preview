@@ -169,7 +169,7 @@ Press the space bar on the Lock Screen, look at the Mac, and you're in. It is of
 
 ## Make it yours
 
-![Settings with a live preview](docs/images/settings.png)
+<img src="docs/images/settings.webp" width="560" alt="The Glass settings, with a live preview">
 
 Nearly everything can be changed, and the settings show a live preview while you do it.
 

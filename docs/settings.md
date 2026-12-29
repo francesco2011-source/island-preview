@@ -6,7 +6,7 @@ Right-click the notch to open the settings, then use the search field at the top
 
 Values in **bold** are the starting ones.
 
-![Settings](images/settings.png)
+![Settings](images/settings.webp)
 
 ## General
 
