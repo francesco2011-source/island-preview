@@ -2,7 +2,7 @@
 
 [← Documentation](README.md)
 
-![Lyrics on the Lock Screen](images/lyrics.png)
+![Lyrics on the Lock Screen](images/lock.webp)
 
 ## Music
 
@@ -32,6 +32,8 @@ The notch keeps working on the Lock Screen for music, timers, volume and brightn
 The Lock Screen normally goes dark quickly. **Keep the display on** leaves it visible for the time you choose. It uses more battery.
 
 ## Clock
+
+![The clock behind a mountain](images/clock.webp)
 
 Island can replace the macOS clock on the Lock Screen with its own.
 

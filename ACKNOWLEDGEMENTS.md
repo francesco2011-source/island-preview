@@ -60,6 +60,10 @@ ArcFace `w600k_mbf`, from [InsightFace](https://github.com/deepinsight/insightfa
 
 The lock and unlock sounds were not made for Island. Their authors and licenses are unknown.
 
+## Pictures in this documentation
+
+The mountain used as wallpaper and cover was made for Island. The verses are from the sonnet that Antonio Vivaldi published with *Winter* in 1725, now in the public domain.
+
 ## Apple
 
 AirPods animations, SF Symbols and system wallpapers belong to Apple. Island reads the animations from macOS and does not include them.

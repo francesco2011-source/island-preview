@@ -2,7 +2,7 @@
 
 [← Documentation](README.md)
 
-![Music](images/music.png)
+![Music](images/music.webp)
 
 ## What you can do
 

@@ -6,7 +6,7 @@
 
 ## Translate
 
-![Translate](images/translate.png)
+![Translate](images/translate.webp)
 
 Type or paste on the left and read the translation on the right. Island detects the language, or you can choose it. It uses Apple's translation, on your Mac: the text isn't sent anywhere. A language may have to be downloaded once from macOS, and Island asks before doing it.
 
@@ -22,6 +22,8 @@ Speak and the text appears as you say it. When you finish you can copy it, or ha
 | Copy when done | Off |
 
 ## Windows
+
+![Windows](images/windows.webp)
 
 Drag a window to the notch. Small shapes appear: let go on one and the window takes that place. If you have more than one display, choose which.
 
@@ -40,7 +42,7 @@ Pick a length and start. Time stays beside the notch, and timers started in Appl
 
 ## Pomodoro
 
-![Pomodoro](images/pomodoro.png)
+![Pomodoro](images/pomodoro.webp)
 
 Focus and breaks, with the time next to the notch.
 
@@ -53,11 +55,13 @@ Focus and breaks, with the time next to the notch.
 
 ## Notes
 
-![Notes](images/notes.png)
+![Notes](images/notes.webp)
 
 A page that is always ready. Write, close the notch, and the note is saved. Pin a note to keep it first, copy it or delete it. Notes are kept on your Mac.
 
 ## Calendar
+
+![Calendar](images/calendar.webp)
 
 Your next events, for today, today and tomorrow, or the week, with a button to join video calls. A reminder appears in the notch before an event, 15 minutes ahead unless you change it. You can hide all-day events and single calendars. Island only reads the calendar.
 
@@ -71,7 +75,7 @@ Current weather and the next hours, from Open-Meteo. Your location is rounded be
 
 ## Widgets
 
-![Widgets](images/widgets.png)
+![Widgets](images/widgets.webp)
 
 A page you build yourself. Click **Edit** to add, move and resize the panels in three sizes, or drop one on another to group them in a folder.
 

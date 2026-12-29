@@ -6,7 +6,7 @@
 
 ## Shelf
 
-![Shelf](images/shelf.png)
+![Shelf](images/files.webp)
 
 Drag files, folders, text or images onto the notch and let go. They stay in the tray until you need them.
 
@@ -36,7 +36,7 @@ While you drag, the notch shows buttons that skip the tray: AirDrop, Convert, Cr
 
 ## Converter
 
-![Converter](images/converter.png)
+![Converter](images/converter.webp)
 
 Drop one or more files on the converter and click a format. The original is never changed and nothing is overwritten. Everything happens on your Mac.
 
@@ -71,7 +71,7 @@ Converted files go to the folder set in **Settings → Converter**: a folder you
 
 ## Downloads
 
-![Downloads](images/downloads.png)
+![Downloads](images/downloads.webp)
 
 Paste a link, or just copy one: Island notices it and offers to download it. It handles normal files, videos from many websites, and torrents.
 

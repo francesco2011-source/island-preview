@@ -6,7 +6,7 @@
 
 ## System
 
-![System](images/system.png)
+![System](images/system.webp)
 
 | Reading | What you see |
 |---|---|
@@ -29,7 +29,7 @@ Your public IP address is hidden at first. If you turn it on, Island asks ipify.
 
 ## Storage
 
-![Storage](images/storage.png)
+![Storage](images/storage.webp)
 
 What is using your disk: apps, photos, movies, music, documents, downloads, macOS and the rest. Click **List** to see the largest items in a category. The first check reads many folders and can take a while; macOS may ask for access to some of them.
 
@@ -37,7 +37,7 @@ Island only measures. It never deletes anything.
 
 ## Mixer and equalizer
 
-![Mixer](images/mixer.png)
+![Mixer](images/mixer.webp)
 
 ### Apps
 
@@ -55,7 +55,7 @@ Per-app volume needs access to system audio. Sound is handled live and never rec
 
 ## Displays
 
-![Displays](images/displays.png)
+![Displays](images/displays.webp)
 
 | Group | What you can change |
 |---|---|
@@ -73,6 +73,8 @@ External monitors differ a lot. If yours doesn't accept commands through its cab
 
 ## Keep awake
 
+![Keep awake](images/keep-awake.webp)
+
 Stops your Mac from sleeping, for 1 minute to 5 hours, or until you turn it off. You can also darken one or more displays while the Mac keeps working. This doesn't lock the Mac: a tap wakes the screen.
 
 | Setting | Starts at |
@@ -85,7 +87,7 @@ Stops your Mac from sleeping, for 1 minute to 5 hours, or until you turn it off.
 
 Up to five batteries at once: the Mac, both AirPods with their case, other Bluetooth devices, and an iPhone, iPad or Apple Watch nearby.
 
-![Charging](images/charging.png)
+![Charging](images/charging.webp)
 
 Short alerts appear when:
 
@@ -94,7 +96,7 @@ Short alerts appear when:
 - headphones, a speaker, mouse, keyboard, controller, USB device or display connects or disconnects;
 - you change listening mode on AirPods, or the audio output changes.
 
-![AirPods listening mode](images/airpods.png)
+![AirPods listening mode](images/airpods.webp)
 
 AirPods turn in 3D, using animations read from macOS. Choose which devices show alerts, how long they last and their style in **Settings → Devices**.
 

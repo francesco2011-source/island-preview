@@ -2,7 +2,7 @@
 
 [← Documentation](README.md)
 
-![Capture](images/capture.png)
+![Capture](images/capture.webp)
 
 The page has three tabs: **Record**, **Screenshot** and **Text**. The first time, macOS asks for the Screen & System Audio Recording permission.
 

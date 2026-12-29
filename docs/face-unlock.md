@@ -7,6 +7,8 @@
 
 It is off until you set it up.
 
+![Face unlock](images/face-unlock.webp)
+
 ## How it works
 
 macOS doesn't let other apps approve a login. When Island recognizes you, it types your saved Mac password on the Lock Screen.

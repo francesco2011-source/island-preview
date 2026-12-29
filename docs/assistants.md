@@ -2,7 +2,7 @@
 
 [← Documentation](README.md)
 
-![Coding assistants](images/coding.png)
+![Coding assistants](images/coding.webp)
 
 If you use Claude Code or Codex on this Mac, the notch shows what they are doing without switching window.
 
