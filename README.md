@@ -1,3 +1,6 @@
+<h1 align="center">✨ This is only a preview.<br>Island looks much better on your Mac.</h1>
+<p align="center">Real Liquid Glass bends whatever is behind it, live. Pictures can only hint at it.</p>
+
 <p align="center"><img src="docs/images/icon.png" width="128" alt="Island icon"></p>
 <h1 align="center">Island</h1>
 <p align="center"><b>Your Mac's notch, put to work.</b><br>Music, files, tools and live activities in native Liquid Glass.</p>
@@ -17,6 +20,12 @@
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
+![The notch in Liquid Glass, bending the colors of the wallpaper behind it](docs/images/glass.webp)
+
+## Liquid Glass
+
+This is what makes Island feel part of macOS. It uses Apple's own Liquid Glass, not an imitation: black at the top, where it meets the notch, then clear towards the edge, where the colors behind it bend and catch the light. Change wallpaper, move a window underneath, and the glass changes with it. The same material is on the Lock Screen, in the music card and in the clock.
+
 ![Moving through the notch: system, mixer, calendar and Pomodoro](docs/images/tour.webp)
 
 The notch is the one part of the screen nobody uses. Island gives it a job. Click it and it opens into whatever you need right now: the song that's playing, a file you parked for later, a timer, a translator. Move away and it's a notch again.
@@ -25,7 +34,7 @@ It started from a simple wish: one app instead of ten, and nothing cluttering th
 
 > Everything you see here is Island itself, recorded while running and placed on a wallpaper. Songs, files and numbers are examples. This page has the app and its documentation; the source code is not included.
 
-**Jump to:** [Music](#music) · [Lock Screen](#lock-screen) · [Files](#files) · [Capture](#capture) · [Everyday tools](#everyday-tools) · [Your Mac](#your-mac) · [Coding assistants](#coding-assistants) · [Face unlock](#face-unlock) · [Make it yours](#make-it-yours) · [Install](#install)
+**Jump to:** [Liquid Glass](#liquid-glass) · [Music](#music) · [Lock Screen](#lock-screen) · [Files](#files) · [Capture](#capture) · [Everyday tools](#everyday-tools) · [Your Mac](#your-mac) · [Coding assistants](#coding-assistants) · [Face unlock](#face-unlock) · [Make it yours](#make-it-yours) · [Install](#install)
 
 ## Music
 
